@@ -12,3 +12,16 @@
 2. check "Both Shift together enable Caps Lock"
 
 ![image](https://user-images.githubusercontent.com/45054071/157995916-5943e897-acb2-454b-9059-75107d95068e.png)
+
+### Emoji Shortcut
+1. Run the following command:
+```bash
+ibus-setup
+```
+
+2. Change it to Alt + Shift + c
+
+![image](https://user-images.githubusercontent.com/45054071/160272124-24911b79-b14e-4224-bec7-97ef1fa1f203.png)
+
+
+
