@@ -12,3 +12,12 @@ ref.
 * https://docs.appimage.org/user-guide/troubleshooting/fuse.html#setting-up-fuse-2-x-on-ubuntu-debian-and-their-derivatives
 * https://github.com/neovim/neovim/wiki/Installing-Neovim#appimage-universal-linux-package
  
+## Wayland
+```
+sudo vim /etc/gdm3/custom.conf
+```
+
+![image](https://user-images.githubusercontent.com/45054071/166084063-fc353997-0110-4ebc-a879-9667ed41c8fe.png)
+
+Note: lmwheel and obs screen/window capture only works with xorg (2022/04/30) 
+ 
