@@ -28,9 +28,17 @@ sudo apt install xdg-desktop-portal-gnome gnome-remote-desktop
 
 ref. https://askubuntu.com/questions/1313369/screen-sharing-with-wayland
 
-## Snap Application Install
+## Obs Studio
 
 ```
-sudo snap install zoom-client
 sudo snap install obs-studio
 ```
+
+## Zoom for screen share
+
+1. Open google-chrome
+2. Go to _chrome://flags_
+3. Enable ```WebRTC PipeWire support```
+4. Use zoom from google-chrome
+
+![image](https://user-images.githubusercontent.com/45054071/172829631-c982ec0f-4110-48f0-bc46-7d23e1049043.png)
