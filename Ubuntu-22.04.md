@@ -39,6 +39,6 @@ sudo snap install obs-studio
 1. Open google-chrome
 2. Go to _chrome://flags_
 3. Enable ```WebRTC PipeWire support```
-4. Use zoom from google-chrome
+4. Use zoom with google-chrome
 
 ![image](https://user-images.githubusercontent.com/45054071/172829631-c982ec0f-4110-48f0-bc46-7d23e1049043.png)
