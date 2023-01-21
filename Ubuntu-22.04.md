@@ -43,6 +43,6 @@ sudo snap install obs-studio
 
 ![image](https://user-images.githubusercontent.com/45054071/172829631-c982ec0f-4110-48f0-bc46-7d23e1049043.png)
 
-### Eyebuds that don't have HSP profile, only HFP profile
+### Earbuds that don't have HSP profile, only HFP profile
 
 https://askubuntu.com/a/1339908/1478247
