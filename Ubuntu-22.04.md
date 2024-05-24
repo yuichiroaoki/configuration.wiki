@@ -46,3 +46,18 @@ sudo snap install obs-studio
 ### Earbuds that don't have HSP profile, only HFP profile
 
 https://askubuntu.com/a/1339908/1478247
+
+## Fcitx5
+```bash
+sudo apt install fcitx5-mozc
+```
+fcitx5-themes
+https://github.com/thep0y/fcitx5-themes-candlelight
+
+Fcitx5 doesn't work with wayland, so edit the configuration file,
+```bash
+sudo vim /etc/gdm3/custom.conf
+```
+to uncomment [remove # from] the line containing
+
+WaylandEnable=false
